@@ -1,0 +1,318 @@
+:root {
+  --navy: #0b1c34;
+  --blue: #18395c;
+  --orange: #ff932d;
+  --white: #ffffff;
+  --grey: #f3f6fa;
+  --green: #157b48;
+  --text: #17283e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+.header {
+  background: var(--navy);
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--orange);
+}
+
+.hero {
+  background: linear-gradient(125deg, #0b1c34, #244c73);
+  color: white;
+  padding: 95px 0;
+}
+
+.eyebrow {
+  color: #b75b00;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero .eyebrow {
+  color: #ffad60;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 65px);
+  line-height: 1.1;
+  max-width: 800px;
+  margin: 18px 0;
+}
+
+h2 {
+  font-size: clamp(27px, 4vw, 38px);
+  line-height: 1.2;
+  margin: 10px 0 25px;
+}
+
+h3 {
+  line-height: 1.3;
+}
+
+.hero-description {
+  max-width: 650px;
+  font-size: 19px;
+  color: #dce5ef;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 28px 0;
+}
+
+.button {
+  display: inline-block;
+  background: var(--orange);
+  color: #14233a;
+  border: none;
+  border-radius: 7px;
+  padding: 16px 25px;
+  font-size: 16px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  filter: brightness(0.94);
+}
+
+.button.small {
+  font-size: 14px;
+  padding: 11px 18px;
+}
+
+.button.whatsapp {
+  background: var(--green);
+  color: white;
+}
+
+.benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.section {
+  padding: 75px 0;
+}
+
+.alternate {
+  background: var(--grey);
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service {
+  padding: 30px;
+  border: 1px solid #dfe5ec;
+  border-top: 4px solid var(--orange);
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 15px #12243e08;
+}
+
+.service p {
+  color: #526174;
+}
+
+.service a {
+  font-weight: 800;
+  color: var(--blue);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.number {
+  font-size: 35px;
+  font-weight: 900;
+  color: #b75b00;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 650px;
+  background: var(--grey);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 15px;
+  font: inherit;
+  border: 1px solid #cbd4df;
+  border-radius: 6px;
+  background: white;
+}
+
+.fine-print {
+  font-size: 13px;
+  color: #526174;
+}
+
+details {
+  background: white;
+  border: 1px solid #dce3eb;
+  border-radius: 7px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+footer nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+footer a {
+  color: #dce5ef;
+  font-size: 14px;
+}
+
+.mobile-bar {
+  display: none;
+}
+
+:focus-visible {
+  outline: 3px solid #df8126;
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    padding-bottom: 64px;
+  }
+
+  .header {
+    padding: 14px 16px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .hero {
+    padding: 55px 0;
+  }
+
+  .hero-description {
+    font-size: 17px;
+  }
+
+  .section {
+    padding: 45px 0;
+  }
+
+  .services, .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .benefits {
+    gap: 8px;
+    flex-direction: column;
+  }
+
+  form {
+    padding: 20px;
+  }
+
+  .mobile-bar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 -3px 15px #0002;
+  }
+
+  .mobile-bar a {
+    flex: 1;
+    text-align: center;
+    padding: 17px 5px;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--navy);
+    background: var(--orange);
+  }
+
+  .mobile-bar a:last-child {
+    background: var(--green);
+    color: white;
+  }
+}
